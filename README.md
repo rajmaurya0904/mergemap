@@ -26,7 +26,7 @@ pip install -e ".[dev]"
 
 ## Limitations
 
-<!-- Honest and short: what it does NOT do, known gaps. -->
+It does not scale well to extremely large repositories (hundreds of thousands of commits) and cannot visualize binary merges that lack textual history.
 
 ## Development
 
