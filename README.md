@@ -2,11 +2,13 @@
 
 **A micro‑service that visualizes Git merge graphs as interactive SVGs, helping teams understand branch strategies.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+Understanding complex Git branch strategies can be a nightmare, especially when merge histories become tangled.
+Teams often waste time deciphering who merged what and when, leading to mis‑communication and bugs.
+Existing tools either produce static images or require manual diagramming, which is error‑prone and hard to keep up‑to‑date.
 
 ## Example
 
-<!-- A real command and its REAL pasted output. Run it first. -->
+
 
 ## Install
 
